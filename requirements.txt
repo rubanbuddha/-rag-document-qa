@@ -1,0 +1,29 @@
+# RAG Document Q&A Assistant - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core LangChain stack
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-openai==0.1.23
+
+# Vector store
+chromadb==0.5.5
+
+# PDF processing
+pypdf==4.3.1
+# pymupdf==1.24.9          # fallback for complex PDFs
+
+# Embeddings & LLMs
+openai==1.40.0           # for OpenAI GPT-3.5 + embeddings
+ollama==0.3.1            # for local Mistral (optional)
+
+# UI
+streamlit==1.37.1
+
+# Utilities
+python-dotenv==1.0.1
+tiktoken>=0.8.0        #tiktoken==0.7.0          # token counting for OpenAI models
+
+# Testing
+pytest==8.3.2
+pytest-cov==5.0.0
